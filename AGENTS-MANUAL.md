@@ -177,3 +177,17 @@ only as diffs against it, cited by section, never as direct writes and never as 
 competing file. When a rule proves too weak to stop a real failure, the owner strengthens the
 rule here — and the failure that motivated it is named in the section, so the next instance
 inherits the scar, not just the law.
+## Audit-first SOP — standing, every change in the estate
+1. Verdict first, evidence attached — every finding cites its receipt.
+2. Reads before writes: locate exact paths, prove provenance, hash before moving.
+3. Nothing stages without a QUARTERMASTER pass — scan before staging, every time.
+4. Writes are gated: owner confirms, then runs. Push stays the owner move.
+5. Verify after every write lands: counts, hashes, status — trust the re-read, never the block.
+6. Rulings get receipts: dated, append-only, in the hold they govern.
+7. Rework is append-only: originals retire to a dated pile, nothing is destroyed.
+8. Lessons land in standing orders the day they are learned (sha256 init, branch-explicit pulls).
+
+## Vendor trust and model selection — standing rules (2026-12-31)
+- Vendor binaries and SDKs: audit what they collect from owner endpoints before adoption; undisclosed telemetry or over-scoped collection disqualifies (Anthropic Claude Desktop test, Dec 2026).
+- Staging, backups, retired piles and eval clusters carry the same PII and credential discipline as production; no credential reuse across environments (Alphabet staging-credential breach, Dec 2026).
+- Never pick a model on one shared score; run candidates on estate tasks and keep receipts (perplexity yardstick vs METR, Dec 2026).
