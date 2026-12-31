@@ -1,3 +1,5 @@
+<img width="1344" height="768" alt="ship16-standing-orders-lockup" src="https://github.com/user-attachments/assets/5dfde4fb-a32d-40a9-8e39-1aff3eb00dd4" />
+
 # A Mirror of My Becoming™ Ship 16 — STANDING ORDERS™
 
 All I learned working with AI — a field manual of documents and step-by-step instructions anyone can adjust to their own use case.
