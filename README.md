@@ -8,3 +8,11 @@ Inside: the corpus manifest practice (every document, with the why and the where
 Status: assembling. No versions on anything — files are idempotent: existing in place, appended, never renamed.
 
 — qaevelyn · https://qaevelyn.github.io
+
+## Two documents, one doctrine
+
+AGENTS-MANUAL.md is how to work with agents. RUNBOOK-Overseer-audit-handoff-2026-12-15.md is how to prove what they did.
+
+The author of this estate was its first auditor: Quartermaster scans, hash receipts, red-team reports — all run on her own work before any outsider saw it. Then she did the harder thing: thirty recorded agent runs, sanitized under written redaction rules, hash-locked, and handed to an external auditor (Alejandro Salusso, ALMA LABS) on written terms — nothing publishes without her consent, findings go to the public errors log first.
+
+You do not have to want an external audit. You have to want your claims believed. Belief needs receipts, and receipts need a process someone else can run. Build. Self-audit. External audit on your terms. Publish the receipts either way.
