@@ -17,3 +17,4 @@ bundle, with the why and the where, and the sanitize check it must pass first.
 
 Rule for every row: nothing enters the bundle until its sanitize check reads CLEAN — the
 bundle is a public-facing ship; the board of record stays on her machine.
+RUNBOOK-Overseer-audit-handoff-2026-12-15.md — owner work; external-audit handoff for the Overseer™ battery (Ship 10). Auditor credited: Alejandro Salusso (ALMA LABS). Staged 2026-12-31 from the retired ship15 pile after provenance ruling.
