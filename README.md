@@ -1,5 +1,4 @@
-# Ship 16 — STANDING ORDERS™
-### A Mirror of My Becoming™
+# A Mirror of My Becoming™ Ship 16 — STANDING ORDERS™
 
 All I learned working with AI — a field manual of documents and step-by-step instructions anyone can adjust to their own use case.
 
